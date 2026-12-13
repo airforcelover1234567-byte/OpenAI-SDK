@@ -1,3 +1,2 @@
 import asyncio
-from agents import Agent, Runner
-from pydantic import BaseModel
+from agents import Agent,Runner
